@@ -74,7 +74,7 @@
           <img src="https://img.shields.io/badge/Project-Carver%20Manager-blue?style=for-the-badge&logo=github" alt="Project Badge" />
         </a>
         <br><br>
-        <p><b>A secure credential manager focused on encryption and AppSec best practices.</b></p>
+        <p><b>A lightweight Java file carver</b></p>
         <img src="https://img.shields.io/github/languages/top/BernardoSPalma/forensics-carver?color=blue&style=flat-square" />
       </td>
     </tr>
