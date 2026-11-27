@@ -70,12 +70,12 @@
   <table border="1" cellspacing="0" cellpadding="10" style="border-collapse: collapse; border: 1px solid #3366FF; border-radius: 10px;">
     <tr>
       <td bgcolor="#002b36">
-        <a href="https://github.com/BernardoSPalma/PasswordManager">
-          <img src="https://img.shields.io/badge/Project-Password%20Manager-blue?style=for-the-badge&logo=github" alt="Project Badge" />
+        <a href="https://github.com/BernardoSPalma/forensics-carver">
+          <img src="https://img.shields.io/badge/Project-Carver%20Manager-blue?style=for-the-badge&logo=github" alt="Project Badge" />
         </a>
         <br><br>
         <p><b>A secure credential manager focused on encryption and AppSec best practices.</b></p>
-        <img src="https://img.shields.io/github/languages/top/BernardoSPalma/PasswordManager?color=blue&style=flat-square" />
+        <img src="https://img.shields.io/github/languages/top/BernardoSPalma/forensics-carver?color=blue&style=flat-square" />
       </td>
     </tr>
   </table>
