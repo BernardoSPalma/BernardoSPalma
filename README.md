@@ -1,90 +1,49 @@
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&theme=cobalt"  />
-</div>
+## Learning log
 
-###
-
-<div align="center">
-  <img height="150" src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fmedia.tenor.com%2FGVk4jB2u_i8AAAAd%2Fcoding.gif&f=1&nofb=1&ipt=5da2a8988b8c6afa77cadbd0e9c057eb3e2251e90c412e4154542a57d273a595"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/bernardo-santos-palma/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<h1 align="center">Hi 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">
-  I'm Bernardo Palma from Portugal!<br><br>
-  🔭 I’m currently studying to become an <b>Application Security Engineer (AppSec)</b>!<br>
-  🌱 I’m currently getting my degree in <b>"Engenharia Informática" (Computer Engineering)</b><br>
-  📫 How to reach me: <a href="mailto:bernardopalmacode@gmail.com"><b>bernardopalmacode@gmail.com</b></a><br>
-  ⚡ Other hobbies: Photography and Videography
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=bernardospalma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186392096%3Fu%3D380ba7d94d546c4dc11c7ca2545abe24e6f91855%26v%3D4" alt="bernardospalma hero visual" />
 </p>
 
-###
+**Bernardo Palma** · Aspiring Application Security Engineer (AppSec) · Computer Engineering Student (Portugal)
 
-<h3 align="left">🛠 Language and tools</h3>
+## About me
 
-###
+> I'm Bernardo Palma from Portugal!
+> - 🔭 Currently studying to become an **Application Security Engineer (AppSec)**
+> - 🌱 Getting my degree in **"Engenharia Informática" (Computer Engineering)**
+> - ⚡ Other hobbies: **Photography and Videography**
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haskell/haskell-original.svg" height="40" alt="haskell logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-</div>
+**Languages & tools**
 
-###
+- Java · Spring
+- C · Haskell
+- PostgreSQL · Linux
+- VS Code · IntelliJ
 
-<h3 align="left">🚀 Current Project</h3>
+## Projects in progress
 
-###
+<details>
+<summary><b>forensics-carver</b> · Carver Manager</summary>
 
-<div align="left">
-  <table border="1" cellspacing="0" cellpadding="10" style="border-collapse: collapse; border: 1px solid #3366FF; border-radius: 10px;">
-    <tr>
-      <td bgcolor="#002b36">
-        <a href="https://github.com/BernardoSPalma/forensics-carver">
-          <img src="https://img.shields.io/badge/Project-Carver%20Manager-blue?style=for-the-badge&logo=github" alt="Project Badge" />
-        </a>
-        <br><br>
-        <p><b>A lightweight Java file carver</b></p>
-        <img src="https://img.shields.io/github/languages/top/BernardoSPalma/forensics-carver?color=blue&style=flat-square" />
-      </td>
-    </tr>
-  </table>
-</div>
+A lightweight Java file carver.<br/>
+<img src="https://img.shields.io/github/languages/top/BernardoSPalma/forensics-carver?color=blue&style=flat-square" alt="Top language" />
 
-###
+[View repository](https://github.com/BernardoSPalma/forensics-carver)
+</details>
 
-<h3 align="left">🔥   My Stats :</h3>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=bernardospalma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186392096%3Fu%3D380ba7d94d546c4dc11c7ca2545abe24e6f91855%26v%3D4" alt="bernardospalma stats visual" />
+</p>
 
-###
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=BernardoSPalma&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=bernardospalma&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F186392096%3Fu%3D380ba7d94d546c4dc11c7ca2545abe24e6f91855%26v%3D4" alt="bernardospalma social visual" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/BernardoSPalma">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/bernardo-santos-palma/">LinkedIn</a> ·
+  <a href="mailto:bernardopalmacode@gmail.com">bernardopalmacode@gmail.com</a>
+</p>
